@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Aquaculture",
+  "description": "AI-Based Smart Aquaculture Monitoring System with Automatic Aerator Control, live ThingSpeak integration, interactive 3D pond visualization, and predictive DO analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
